@@ -1,0 +1,15 @@
+[tc-profile] frame=1 render_us=211 diff_us=0 region_us=5 submit_us=2 damage=374x39 input_changed=1 buffer_count=1 submitted=1
+[tc-profile] frame=1 presented_ms=3.358 refresh_ms=16.667 flags=0x1
+[tc-profile] frame=2 render_us=248 diff_us=40 region_us=7 submit_us=2 damage=250x57 input_changed=1 buffer_count=2 submitted=1
+[tc-profile] frame=2 presented_ms=0.181 refresh_ms=16.667 flags=0x1
+[tc-profile] frame=3 render_us=78 diff_us=6 region_us=4 submit_us=1 damage=250x57 input_changed=1 buffer_count=2 submitted=1
+[tc-profile] frame=3 presented_ms=0.187 refresh_ms=16.667 flags=0x1
+[tc-profile] frame=3 render_us=17 diff_us=2 region_us=0 submit_us=0 damage=0x0 input_changed=0 buffer_count=2 submitted=0
+PASS: buffer release, deferred redraw, Russian keyboard, asynchronous clipboard
+PASS: unchanged pixels do not attach another buffer; old expanded pixels cleared
+PASS: browser wake priority
+PASS: idle waits instead of spinning
+adapter-test Rss:                2896 kB
+adapter-test Pss:                1914 kB
+adapter-test Private_Clean:       624 kB
+adapter-test Private_Dirty:      1032 kB

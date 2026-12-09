@@ -1,0 +1,5 @@
+READY
+PASS server: frame 1; focus=0; region updates=2
+PASS server: frame 2; focus=2; region updates=3
+PASS server: drag committed once at release
+PASS server: frame 3; focus=0; region updates=4

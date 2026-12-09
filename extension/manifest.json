@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "TrueConf Desktop Bridge (unofficial)",
+  "version": "0.3.3",
+  "description": "Connect your open TrueConf chat to a local desktop overlay.",
+  "minimum_chrome_version": "111",
+  "permissions": [
+    "nativeMessaging",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://as10.trueconf.rt.ru/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "TrueConf Desktop"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://as10.trueconf.rt.ru/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://as10.trueconf.rt.ru/*"
+      ],
+      "js": [
+        "page.js"
+      ],
+      "world": "MAIN",
+      "run_at": "document_idle"
+    }
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArabMUoxVuiCsirGjK8eHQ++YcBNk+Wr9I81Y2Byi0yJir2WWKdkfrUSkei3eDcol74+WlyPObEa7/xwBKdIt/ff7vZ06LpakcZzNvXbCSqEPnAqASVYz464Z+0itcS9aqrEqSnBoADoMJ9d7bdCQydXiW4gE+GgefqtaLDEcIZXkQ6TE9vb0uxTRt8Ky5IVdzFDrCAVnBLZJ6FfWPPXl9962Ha6vELJROuRx16ieak+6Q/4Gywz7rWPNC0sN/HMvKf9fr66VVJgjMlU8S9nZ99RiOJqrI03jLYJBsFhYtsB+gDFXqsmasTwRxIW2MPVTybnf2hLQekBTtJH1PkZeEQIDAQAB"
+}

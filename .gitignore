@@ -1,0 +1,26 @@
+
+# Rust build artifacts
+/target/
+
+# Private signing keys
+*.pem
+*.key
+*.p12
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Local configuration
+.env
+token
+token.txt
+
+# IDE
+.idea/
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
